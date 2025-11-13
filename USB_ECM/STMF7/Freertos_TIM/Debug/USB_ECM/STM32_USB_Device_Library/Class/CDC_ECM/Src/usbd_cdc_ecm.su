@@ -1,0 +1,17 @@
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:290:16:USBD_CDC_ECM_Init	24	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:392:16:USBD_CDC_ECM_DeInit	16	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:435:16:USBD_CDC_ECM_Setup	40	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:536:16:USBD_CDC_ECM_DataIn	24	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:596:16:USBD_CDC_ECM_DataOut	24	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:651:16:USBD_CDC_ECM_EP0_RxReady	24	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:677:17:USBD_CDC_ECM_GetFSCfgDesc	32	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:708:17:USBD_CDC_ECM_GetHSCfgDesc	32	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:739:17:USBD_CDC_ECM_GetOtherSpeedCfgDesc	32	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:770:10:USBD_CDC_ECM_GetDeviceQualifierDescriptor	16	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:783:9:USBD_CDC_ECM_RegisterInterface	16	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:806:17:USBD_CDC_ECM_USRStringDescriptor	24	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:840:9:USBD_CDC_ECM_SetTxBuffer	32	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:863:9:USBD_CDC_ECM_SetRxBuffer	24	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:890:9:USBD_CDC_ECM_TransmitPacket	24	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:931:9:USBD_CDC_ECM_ReceivePacket	24	static
+../USB_ECM/STM32_USB_Device_Library/Class/CDC_ECM/Src/usbd_cdc_ecm.c:960:9:USBD_CDC_ECM_SendNotification	40	static

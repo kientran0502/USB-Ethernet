@@ -1,0 +1,17 @@
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:121:32:pxFindLocalEndpoint	16	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:152:38:prvMACResolve	32	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:190:31:eNDGetCacheEntry	40	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:285:10:vNDRefreshCacheEntry	72	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:359:10:vNDAgeCache	24	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:427:10:FreeRTOS_ClearND	24	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:457:38:prvNDCacheLookup	72	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:517:14:FreeRTOS_PrintNDCache	120	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:556:17:prvReturnICMP_IPv6	24	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:604:10:vNDSendNeighbourSolicitation	80	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:876:29:pcMessageType	24	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:937:17:prvCheckWaitingBuffer	40	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:979:30:prvProcessICMPMessage_IPv6	120	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:1183:10:FreeRTOS_OutputAdvertiseIPv6	56	static,ignoring_inline_asm
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:1274:16:FreeRTOS_CreateIPv6Address	72	static,ignoring_inline_asm
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:1348:16:xCheckRequiresNDResolution	152	static,ignoring_inline_asm
+../User/FreeRTOS-Plus-TCP/FreeRTOS_ND.c:1413:10:vNDSendUnsolicited	8	static

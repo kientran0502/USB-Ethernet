@@ -1,0 +1,16 @@
+../User/tcpip.c:157:22:pxUSBECM_FillInterfaceDescriptor	16	static
+../User/tcpip.c:177:6:tcpip_init	24	static
+../User/tcpip.c:208:6:tcpip_deinit	8	static
+../User/tcpip.c:225:6:vApplicationIPNetworkEventHook	16	static
+../User/tcpip.c:258:13:uxRand	8	static
+../User/tcpip.c:269:19:xApplicationGetRandomNumber	16	static
+../User/tcpip.c:286:17:ulApplicationGetNextSequenceNumber	24	static
+../User/tcpip.c:415:9:tcpip_output	16	static
+../User/tcpip.c:445:13:tcpip_macTask	40	static
+../User/tcpip.c:544:13:tcpip_invokeMacTask	8	static
+../User/tcpip.c:565:6:vApplicationMallocFailedHook	4	static
+../User/tcpip.c:581:6:vApplicationPingReplyHook	16	static
+../User/tcpip.c:608:13:tcpip_rngInit	8	static
+../User/tcpip.c:621:13:tcpip_rngDeInit	4	static
+../User/tcpip.c:632:17:tcpip_getRandomNumber	8	static
+../User/tcpip.c:644:9:tcpip_enqueue	24	static

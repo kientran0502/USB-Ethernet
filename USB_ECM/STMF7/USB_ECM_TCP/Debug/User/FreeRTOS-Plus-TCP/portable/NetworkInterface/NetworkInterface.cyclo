@@ -1,0 +1,2 @@
+../User/FreeRTOS-Plus-TCP/portable/NetworkInterface/NetworkInterface.c:68:12:xNetworkInterfaceInitialise	1
+../User/FreeRTOS-Plus-TCP/portable/NetworkInterface/NetworkInterface.c:82:12:xNetworkInterfaceOutput	2

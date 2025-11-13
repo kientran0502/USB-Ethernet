@@ -1,0 +1,7 @@
+../User/queuex.c:73:6:queue_init	2
+../User/queuex.c:117:13:queue_manager	5
+../User/queuex.c:153:13:queue_dequeue	3
+../User/queuex.c:196:17:queue_enqueue	4
+../User/queuex.c:253:10:queue_getHeadBuffer	1
+../User/queuex.c:264:10:queue_getTailBuffer	1
+../User/queuex.c:275:9:queue_isFull	2

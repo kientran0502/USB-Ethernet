@@ -1,0 +1,9 @@
+../User/FreeRTOS-Plus-TCP/FreeRTOS_RA.c:98:23:xGetLinkLocalAddress	4
+../User/FreeRTOS-Plus-TCP/FreeRTOS_RA.c:129:10:vNDSendRouterSolicitation	6
+../User/FreeRTOS-Plus-TCP/FreeRTOS_RA.c:235:10:vReceiveNA	5
+../User/FreeRTOS-Plus-TCP/FreeRTOS_RA.c:270:38:vReceiveRA_ReadReply	8
+../User/FreeRTOS-Plus-TCP/FreeRTOS_RA.c:361:10:vReceiveRA	8
+../User/FreeRTOS-Plus-TCP/FreeRTOS_RA.c:440:23:xRAProcess_HandleWaitStates	7
+../User/FreeRTOS-Plus-TCP/FreeRTOS_RA.c:532:23:xRAProcess_HandleOtherStates	8
+../User/FreeRTOS-Plus-TCP/FreeRTOS_RA.c:627:17:vRAProcessInit	1
+../User/FreeRTOS-Plus-TCP/FreeRTOS_RA.c:639:10:vRAProcess	4

@@ -1,0 +1,8 @@
+../User/FreeRTOS-Plus-TCP/portable/BufferManagement/BufferAllocation_2.c:87:12:xNetworkBuffersInitialise	6
+../User/FreeRTOS-Plus-TCP/portable/BufferManagement/BufferAllocation_2.c:168:11:pucGetNetworkBuffer	9
+../User/FreeRTOS-Plus-TCP/portable/BufferManagement/BufferAllocation_2.c:235:6:vReleaseNetworkBuffer	2
+../User/FreeRTOS-Plus-TCP/portable/BufferManagement/BufferAllocation_2.c:253:29:pxGetNetworkBufferWithDescriptor	14
+../User/FreeRTOS-Plus-TCP/portable/BufferManagement/BufferAllocation_2.c:394:6:vReleaseNetworkBufferAndDescriptor	4
+../User/FreeRTOS-Plus-TCP/portable/BufferManagement/BufferAllocation_2.c:440:13:uxGetNumberOfFreeNetworkBuffers	1
+../User/FreeRTOS-Plus-TCP/portable/BufferManagement/BufferAllocation_2.c:446:13:uxGetMinimumFreeNetworkBuffers	1
+../User/FreeRTOS-Plus-TCP/portable/BufferManagement/BufferAllocation_2.c:452:29:pxResizeNetworkBufferWithDescriptor	4

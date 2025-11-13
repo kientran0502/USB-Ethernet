@@ -1,0 +1,7 @@
+../User/FreeRTOS-Plus-TCP/FreeRTOS_IPv4.c:72:23:xCheckIPv4SizeFields	14
+../User/FreeRTOS-Plus-TCP/FreeRTOS_IPv4.c:195:12:xIsIPv4Multicast	3
+../User/FreeRTOS-Plus-TCP/FreeRTOS_IPv4.c:223:12:xIsIPv4Broadcast	8
+../User/FreeRTOS-Plus-TCP/FreeRTOS_IPv4.c:280:12:xBadIPv4Loopback	4
+../User/FreeRTOS-Plus-TCP/FreeRTOS_IPv4.c:303:12:xIsIPv4Loopback	3
+../User/FreeRTOS-Plus-TCP/FreeRTOS_IPv4.c:327:29:prvAllowIPPacketIPv4	7
+../User/FreeRTOS-Plus-TCP/FreeRTOS_IPv4.c:589:29:prvCheckIP4HeaderOptions	1

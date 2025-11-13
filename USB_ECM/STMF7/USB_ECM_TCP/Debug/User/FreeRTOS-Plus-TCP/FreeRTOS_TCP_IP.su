@@ -1,0 +1,10 @@
+../User/FreeRTOS-Plus-TCP/FreeRTOS_TCP_IP.c:100:10:vSocketCloseNextTime	16	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_TCP_IP.c:116:10:vSocketListenNextTime	16	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_TCP_IP.c:145:16:xTCPSocketCheck	48	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_TCP_IP.c:247:10:prvTCPTouchSocket	16	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_TCP_IP.c:268:23:vTCPRemoveTCPChild	32	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_TCP_IP.c:311:10:vTCPStateChange	120	static,ignoring_inline_asm
+../User/FreeRTOS-Plus-TCP/FreeRTOS_TCP_IP.c:612:16:prvTCPNextTimeout	32	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_TCP_IP.c:691:28:xGetSourceAddrFromBuffer	56	static
+../User/FreeRTOS-Plus-TCP/FreeRTOS_TCP_IP.c:743:16:xProcessReceivedTCPPacket	120	static,ignoring_inline_asm
+../User/FreeRTOS-Plus-TCP/FreeRTOS_TCP_IP.c:997:16:xTCPCheckNewClient	40	static
